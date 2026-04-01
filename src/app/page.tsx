@@ -202,7 +202,7 @@ export default function LandingPage() {
           role: "Collector",
           company: "FineArts Co",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/charming-woman-looks-into-camera-smiles-caucasian-short-haired-lady-black-jacket-laughing-posing-isolated_197531-18517.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/charming-woman-looks-into-camera-smiles-caucasian-short-haired-lady-black-jacket-laughing-posing-isolated_197531-18517.jpg?_wi=1",
         },
         {
           id: "2",
@@ -234,7 +234,7 @@ export default function LandingPage() {
           role: "Architect",
           company: "Studio Urban",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/charming-woman-looks-into-camera-smiles-caucasian-short-haired-lady-black-jacket-laughing-posing-isolated_197531-18517.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/charming-woman-looks-into-camera-smiles-caucasian-short-haired-lady-black-jacket-laughing-posing-isolated_197531-18517.jpg?_wi=2",
         },
       ]}
       title="Voices of Print"
